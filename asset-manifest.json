@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/React/static/css/main.f33a0d40.css",
-    "main.js": "/React/static/js/main.3779241c.js",
-    "static/media/savings.svg": "/React/static/media/savings.25a5174d3c0ce57522d68f3ba58b7407.svg",
-    "index.html": "/React/index.html",
-    "static/media/loading.svg": "/React/static/media/loading.cb532fb55bf84419963cc55778925f86.svg",
-    "main.f33a0d40.css.map": "/React/static/css/main.f33a0d40.css.map",
-    "main.3779241c.js.map": "/React/static/js/main.3779241c.js.map"
+    "main.css": "/costs-react/static/css/main.cd9ecfd1.css",
+    "main.js": "/costs-react/static/js/main.952890b5.js",
+    "static/media/savings.svg": "/costs-react/static/media/savings.25a5174d3c0ce57522d68f3ba58b7407.svg",
+    "index.html": "/costs-react/index.html",
+    "static/media/loading.svg": "/costs-react/static/media/loading.5ff8599871e56a8a672f0861a01ef3bc.svg",
+    "main.cd9ecfd1.css.map": "/costs-react/static/css/main.cd9ecfd1.css.map",
+    "main.952890b5.js.map": "/costs-react/static/js/main.952890b5.js.map"
   },
   "entrypoints": [
-    "static/css/main.f33a0d40.css",
-    "static/js/main.3779241c.js"
+    "static/css/main.cd9ecfd1.css",
+    "static/js/main.952890b5.js"
   ]
 }
