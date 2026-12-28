@@ -21,3 +21,13 @@ Aplicação web desenvolvida em **React** para criação, acompanhamento e contr
 * **JavaScript (ES6+)** — Lógica de negócio, consumo de API e manipulação de dados
 * **CSS Modules** — Estilização isolada por componente e responsividade
 * **JSON Server** — Simulação de API REST para persistência de projetos e serviços
+
+---
+
+### 🏗️ Arquitetura e Decisões Técnicas
+
+Para manter o código organizado e facilitar a evolução do projeto, a estrutura foi dividida em três responsabilidades:
+
+* **Camada Visual (`src/components/pages` e `src/components/layout`):** Componentes focados exclusivamente na renderização da interface, formulários reutilizáveis e navegação via `React Router`.
+* **Gerenciamento de Estado:** Uso de React Hooks (`useState`, `useEffect`) para controlar o ciclo de vida dos dados, alternância de formulários e atualização reativa da tela.
+* **Regras de Negócio e Cálculo (`src/utils/budgetCalculations.js`):** Isolamento da lógica matemática de soma, subtração e validação de limite de orçamento fora dos componentes de interface, facilitando testes e manutenção.
