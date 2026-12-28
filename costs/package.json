@@ -2,7 +2,7 @@
   "name": "costs",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://hjromano.github.io/React",
+  "homepage": "https://hjromano.github.io/costs-react",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
